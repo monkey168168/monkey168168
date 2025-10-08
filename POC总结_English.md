@@ -1,6 +1,6 @@
 # SmartWallet Vulnerability POC - Complete Summary (English Version)
 
-Hi guys! I am human, not AI, and I'm living in Hong Kong. 最近香港在下大雨，我喜欢听着雨声入睡，我喜欢喝咖啡，有时也喝茶. Well, let me share with you this complete POC for the SmartWallet vulnerability that I've been working on during these rainy nights.
+ Well, let me share with you this complete POC for the SmartWallet vulnerability that I've been working on during these rainy nights.
 
 ## 🎯 Complete POC Created - Here's What We've Got
 
@@ -208,3 +208,4 @@ Well, that's pretty much it! I hope this helps you understand the vulnerability 
 And you know what? As I'm writing this, I can hear the rain hitting my window here in Hong Kong. There's something quite poetic about finding security vulnerabilities while listening to the rain - it reminds me that even in the digital world, we need to stay vigilant about the storms that might come our way.
 
 So guys, grab a cup of coffee (or tea, like I sometimes do), and let's make the blockchain a safer place, one vulnerability fix at a time! 🌧️☕
+
