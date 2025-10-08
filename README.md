@@ -1,16 +1,39 @@
-## Hi there 👋
+## Plume Smart Wallet Contracts
 
-<!--
-**monkey168168/monkey168168** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+These are the smart contracts that enable smart wallets on Plume.
 
-Here are some ideas to get you started:
+### Setup
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+```bash
+$ foundryup
+$ forge install
+```
+
+### Compile
+
+```bash
+$ forge compile
+```
+
+### Test
+
+```bash
+$ forge test
+$ forge coverage --ir-minimum
+```
+
+### Deploy
+
+```bash
+$ forge script script/DeploySmartWallet.s.sol --rpc-url $RPC_URL --broadcast \
+    --verify --verifier blockscout --verifier-url $VERIFIER_URL -g 500 --legacy
+```
+
+### Slither (static analysis)
+
+1. [Install slither](https://github.com/crytic/slither#how-to-install)
+
+```bash
+# Get list of issues
+$ slither --config-file slither.config.json .
+```
