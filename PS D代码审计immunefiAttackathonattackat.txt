@@ -1,0 +1,186 @@
+PS D:\代码审计\immunefi\Attackathon\attackathon-plume-network-main\smart-wallets> forge test   
+Warning: This is a nightly build of Foundry. It is recommended to use the latest stable version. To mute this warning set `FOUNDRY_DISABLE_NIGHTLY_WARNING` in your environment. 
+
+[⠒] Compiling...
+No files changed, compilation skipped
+
+Ran 1 test for test/AssetToken.t.sol:AssetTokenTest
+[FAIL: InvalidInitialization()] setUp() (gas: 0)
+Suite result: FAILED. 0 passed; 1 failed; 0 skipped; finished in 997.20µs (0.00ns CPU time)    
+
+Ran 3 tests for test/SignedOperations.t.sol:SignedOperationsTest
+[PASS] testCancelSignedOperations() (gas: 30272)
+[PASS] testRevertExpiredSignature() (gas: 21313)
+[PASS] testRevertInvalidNonce() (gas: 43135)
+Suite result: ok. 3 passed; 0 failed; 0 skipped; finished in 916.50µs (679.90µs CPU time)      
+
+Ran 1 test for src/mocks/MockAssetToken.sol:MockAssetToken
+[PASS] test() (gas: 796)
+Suite result: ok. 1 passed; 0 failed; 0 skipped; finished in 77.90µs (11.10µs CPU time)        
+
+Ran 1 test for src/mocks/MockYieldCurrency.sol:MockYieldCurrency
+[PASS] test() (gas: 356)
+Suite result: ok. 1 passed; 0 failed; 0 skipped; finished in 66.80µs (12.90µs CPU time)        
+
+Ran 1 test for test/AssetVault.t.sol:AssetVaultTest
+[FAIL: InvalidInitialization()] setUp() (gas: 0)
+Suite result: FAILED. 0 passed; 1 failed; 0 skipped; finished in 849.80µs (0.00ns CPU time)    
+
+Ran 4 tests for test/WalletProxy.t.sol:WalletProxyTest
+[PASS] test() (gas: 470)
+[PASS] test_constructor() (gas: 117410)
+[PASS] test_fallback() (gas: 12138)
+[FAIL: assertion failed: 0x0000000000000000000000000000000000000000 != 0x5615dEB798BB3E4dFa0139dFa1b3D433Cc23b72f] test_implementation() (gas: 140408)
+Suite result: FAILED. 3 passed; 1 failed; 0 skipped; finished in 390.80µs (128.00µs CPU time)  
+
+Ran 1 test for src/mocks/MockSmartWallet.sol:MockSmartWallet
+[PASS] test() (gas: 459)
+Suite result: ok. 1 passed; 0 failed; 0 skipped; finished in 54.20µs (12.20µs CPU time)        
+
+Ran 1 test for script/UpgradeYieldToken.s.sol:UpgradeYieldToken
+[PASS] test() (gas: 408)
+Suite result: ok. 1 passed; 0 failed; 0 skipped; finished in 166.90µs (23.40µs CPU time)       
+
+Ran 1 test for src/mocks/MockUserWallet.sol:MockUserWallet
+[PASS] test() (gas: 148)
+Suite result: ok. 1 passed; 0 failed; 0 skipped; finished in 65.00µs (15.90µs CPU time)        
+
+Ran 1 test for src/mocks/MockYieldReceiver.sol:MockYieldReceiver
+[PASS] test() (gas: 122)
+Suite result: ok. 1 passed; 0 failed; 0 skipped; finished in 64.40µs (15.10µs CPU time)        
+
+Ran 1 test for script/DeployYieldToken.s.sol:DeployYieldToken
+[PASS] test() (gas: 416)
+Suite result: ok. 1 passed; 0 failed; 0 skipped; finished in 204.90µs (15.10µs CPU time)       
+
+Ran 1 test for test/YieldDistributionTokenTest.t.sol:YieldDistributionTokenTest
+[FAIL: InvalidInitialization()] setUp() (gas: 0)
+Suite result: FAILED. 0 passed; 1 failed; 0 skipped; finished in 330.20µs (0.00ns CPU time)    
+
+Ran 5 tests for test/SmartWalletExploit.t.sol:SmartWalletExploitTest
+[PASS] test_AssetVaultAutoCreation() (gas: 897604)
+[FAIL: assertion failed: 0 != 300000000000000000000] test_BatchAttackMultipleWallets() (gas: 4803098)
+[FAIL: assertion failed: 0 != 1000000000000000000000] test_UnauthorizedYieldClaim() (gas: 906572)
+[FAIL: Attack should result in yield theft] test_VulnerabilityImpact() (gas: 901832)
+[FAIL: assertion failed: 0 != 500000000000000000000] test_YieldRedirectionAttack() (gas: 941109)
+Suite result: FAILED. 1 passed; 4 failed; 0 skipped; finished in 977.00µs (641.90µs CPU time)  
+
+Ran 4 tests for test/WalletFactory.t.sol:WalletFactoryTest
+[PASS] test() (gas: 482)
+[FAIL: assertion failed: 0x0000000000000000000000000000000000000000 != 0x5615dEB798BB3E4dFa0139dFa1b3D433Cc23b72f] test_constructor() (gas: 2317974)
+[PASS] test_upgrade() (gas: 1965429)
+[PASS] test_upgradeFail() (gas: 1939770)
+Suite result: FAILED. 3 passed; 1 failed; 0 skipped; finished in 758.30µs (407.10µs CPU time)  
+
+Ran 1 test for test/scenario/YieldDistributionToken.t.sol:YieldDistributionTokenScenarioTest   
+[FAIL: InvalidInitialization()] setUp() (gas: 0)
+Suite result: FAILED. 0 passed; 1 failed; 0 skipped; finished in 350.10µs (0.00ns CPU time)    
+
+Ran 1 test for test/YieldToken.t.sol:YieldTokenTest
+[FAIL: NotInitializing()] setUp() (gas: 0)
+Suite result: FAILED. 0 passed; 1 failed; 0 skipped; finished in 834.50µs (0.00ns CPU time)    
+
+Ran 5 tests for test/ExploitTest.t.sol:ExploitTest
+[PASS] test_AssetVaultAutoCreation() (gas: 897604)
+[FAIL: assertion failed: 0 != 300000000000000000000] test_BatchAttackMultipleWallets() (gas: 4803098)
+[FAIL: assertion failed: 0 != 1000000000000000000000] test_UnauthorizedYieldClaim() (gas: 906572)
+[FAIL: Attack should result in yield theft] test_VulnerabilityImpact() (gas: 901832)
+[FAIL: assertion failed: 0 != 500000000000000000000] test_YieldRedirectionAttack() (gas: 941109)
+Suite result: FAILED. 1 passed; 4 failed; 0 skipped; finished in 1.06ms (750.00µs CPU time)    
+
+Ran 3 tests for test/TestWalletImplementation.t.sol:TestWalletImplementationTest
+[PASS] test() (gas: 460)
+[PASS] test_setters() (gas: 28985)
+[FAIL: assertion failed: 0xb174C0CC1e0990d00e9f455151A2aE6Af30c5fd8 != 0x992F86ED5bb3A3587E8A9AE8CbbfEBFDeCC56e6b] test_upgrade() (gas: 2474151)
+Suite result: FAILED. 2 passed; 1 failed; 0 skipped; finished in 390.00µs (218.40µs CPU time)  
+
+Ran 2 tests for test/Empty.t.sol:EmptyTest
+[PASS] test() (gas: 408)
+[PASS] test_constructor() (gas: 44050)
+Suite result: ok. 2 passed; 0 failed; 0 skipped; finished in 100.90µs (39.10µs CPU time)       
+
+Ran 1 test for src/mocks/MockInvalidAssetToken.sol:MockInvalidAssetToken
+[PASS] test() (gas: 434)
+Suite result: ok. 1 passed; 0 failed; 0 skipped; finished in 100.20µs (43.70µs CPU time)       
+
+Ran 1 test for script/UpgradeAssetToken.s.sol:UpgradeAssetToken
+[PASS] test() (gas: 416)
+Suite result: ok. 1 passed; 0 failed; 0 skipped; finished in 168.30µs (10.00µs CPU time)       
+
+Ran 1 test for script/DeployAssetToken.s.sol:DeployAssetToken
+[PASS] test() (gas: 416)
+Suite result: ok. 1 passed; 0 failed; 0 skipped; finished in 195.90µs (12.90µs CPU time)       
+
+Ran 3 tests for test/WalletUtils.t.sol:WalletUtilsTest
+[PASS] test() (gas: 468)
+[PASS] test_onlyWallet() (gas: 5982)
+[PASS] test_onlyWalletFail() (gas: 9364)
+Suite result: ok. 3 passed; 0 failed; 0 skipped; finished in 279.10µs (71.20µs CPU time)       
+
+Ran 13 tests for test/SmartWallet.t.sol:SmartWalletTest
+[PASS] test_ClaimAndRedistributeYield() (gas: 881833)
+[PASS] test_DeployAssetVault() (gas: 873677)
+[PASS] test_DeployAssetVaultTwice() (gas: 877841)
+[PASS] test_FallbackToUserWallet() (gas: 36290)
+[PASS] test_GetAssetVault() (gas: 874798)
+[PASS] test_GetBalanceLocked() (gas: 880890)
+[PASS] test_ReceiveEther() (gas: 12765)
+[PASS] test_ReceiveYield() (gas: 10170)
+[PASS] test_ReceiveYieldTransferFailed() (gas: 10826)
+[PASS] test_TransferYield() (gas: 1469284)
+[PASS] test_TransferYieldUnauthorized() (gas: 15899)
+[PASS] test_Upgrade() (gas: 31628)
+[PASS] test_UpgradeUnauthorized() (gas: 11911)
+Suite result: ok. 13 passed; 0 failed; 0 skipped; finished in 1.06ms (5.58ms CPU time)
+
+Ran 3 tests for test/SmartWalletExploitSimple.t.sol:SmartWalletExploitTest
+[PASS] testAssetVaultAutoCreation() (gas: 884194)
+[FAIL: panic: assertion failed (0x01)] testBatchAttackMultipleWallets() (gas: 4771471)
+[FAIL: panic: assertion failed (0x01)] testUnauthorizedYieldClaim() (gas: 893522)
+Suite result: FAILED. 1 passed; 2 failed; 0 skipped; finished in 1.42ms (645.90µs CPU time)    
+
+Ran 25 test suites in 18.93ms (11.88ms CPU time): 42 tests passed, 18 failed, 0 skipped (60 total tests)
+
+Failing tests:
+Encountered 1 failing test in test/AssetToken.t.sol:AssetTokenTest
+[FAIL: InvalidInitialization()] setUp() (gas: 0)
+
+Encountered 1 failing test in test/AssetVault.t.sol:AssetVaultTest
+[FAIL: InvalidInitialization()] setUp() (gas: 0)
+
+Encountered 4 failing tests in test/ExploitTest.t.sol:ExploitTest
+[FAIL: assertion failed: 0 != 300000000000000000000] test_BatchAttackMultipleWallets() (gas: 4803098)
+[FAIL: assertion failed: 0 != 1000000000000000000000] test_UnauthorizedYieldClaim() (gas: 906572)
+[FAIL: Attack should result in yield theft] test_VulnerabilityImpact() (gas: 901832)
+[FAIL: assertion failed: 0 != 500000000000000000000] test_YieldRedirectionAttack() (gas: 941109)
+
+Encountered 4 failing tests in test/SmartWalletExploit.t.sol:SmartWalletExploitTest
+[FAIL: assertion failed: 0 != 300000000000000000000] test_BatchAttackMultipleWallets() (gas: 4803098)
+[FAIL: assertion failed: 0 != 1000000000000000000000] test_UnauthorizedYieldClaim() (gas: 906572)
+[FAIL: Attack should result in yield theft] test_VulnerabilityImpact() (gas: 901832)
+[FAIL: assertion failed: 0 != 500000000000000000000] test_YieldRedirectionAttack() (gas: 941109)
+
+Encountered 2 failing tests in test/SmartWalletExploitSimple.t.sol:SmartWalletExploitTest      
+[FAIL: panic: assertion failed (0x01)] testBatchAttackMultipleWallets() (gas: 4771471)
+[FAIL: panic: assertion failed (0x01)] testUnauthorizedYieldClaim() (gas: 893522)
+
+Encountered 1 failing test in test/TestWalletImplementation.t.sol:TestWalletImplementationTest 
+[FAIL: assertion failed: 0xb174C0CC1e0990d00e9f455151A2aE6Af30c5fd8 != 0x992F86ED5bb3A3587E8A9AE8CbbfEBFDeCC56e6b] test_upgrade() (gas: 2474151)
+
+Encountered 1 failing test in test/WalletFactory.t.sol:WalletFactoryTest
+[FAIL: assertion failed: 0x0000000000000000000000000000000000000000 != 0x5615dEB798BB3E4dFa0139dFa1b3D433Cc23b72f] test_constructor() (gas: 2317974)
+
+Encountered 1 failing test in test/WalletProxy.t.sol:WalletProxyTest
+[FAIL: assertion failed: 0x0000000000000000000000000000000000000000 != 0x5615dEB798BB3E4dFa0139dFa1b3D433Cc23b72f] test_implementation() (gas: 140408)
+
+Encountered 1 failing test in test/YieldDistributionTokenTest.t.sol:YieldDistributionTokenTest 
+[FAIL: InvalidInitialization()] setUp() (gas: 0)
+
+Encountered 1 failing test in test/YieldToken.t.sol:YieldTokenTest
+[FAIL: NotInitializing()] setUp() (gas: 0)
+
+Encountered 1 failing test in test/scenario/YieldDistributionToken.t.sol:YieldDistributionTokenScenarioTest
+[FAIL: InvalidInitialization()] setUp() (gas: 0)
+
+Encountered a total of 18 failing tests, 42 tests succeeded
+PS D:\代码审计\immunefi\Attackathon\attackathon-plume-network-main\smart-wallets>
